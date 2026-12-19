@@ -1,0 +1,3832 @@
+{
+  "schemaVersion": 1,
+  "currency": "RUB",
+  "sourceNote": "Цены и порции переписаны с фотографий пользователя. Составы и характеристики — из его заметок и карточек, не подтверждены технологическими картами. Отсутствие ингредиента не означает его отсутствие в блюде.",
+  "categories": [
+    "Салаты",
+    "Горячие закуски",
+    "Хинкали",
+    "Холодные закуски",
+    "Супы",
+    "Горячие блюда",
+    "Гарниры",
+    "Выпечка",
+    "Соусы",
+    "Мангал",
+    "Десерты",
+    "Детское меню",
+    "Молочные коктейли",
+    "Кофе",
+    "Чай",
+    "Домашние лимонады",
+    "Безалкогольные напитки",
+    "Пиво",
+    "Алкогольные коктейли",
+    "Настойки",
+    "Водка",
+    "Коньяк / бренди",
+    "Виски / бурбон",
+    "Чача",
+    "Текила",
+    "Джин",
+    "Ликёры",
+    "Ром",
+    "Грузинские красные вина",
+    "Грузинские белые вина",
+    "Красные вина мира",
+    "Белые вина мира",
+    "Игристые вина"
+  ],
+  "items": [
+    {
+      "id": "steak-salad",
+      "category": "Салаты",
+      "name": "Стейк-салат от Шефа",
+      "variants": [
+        {
+          "id": "steak-salad-1",
+          "portion": "180 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Айсберг, томаты, пармезан, говяжья вырезка прожарки medium, крем-бальзамик, запечённый болгарский перец.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить наличие лука."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "caesar-chicken",
+      "category": "Салаты",
+      "name": "Цезарь с курицей",
+      "variants": [
+        {
+          "id": "caesar-chicken-1",
+          "portion": "180 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Айсберг, помидоры черри, пармезан, соус цезарь, жареное охлаждённое куриное филе, перепелиное яйцо. Соус цезарь: майонез, чеснок, анчоус, каперсы, горчица, сок лимона.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "caesar-shrimp",
+      "category": "Салаты",
+      "name": "Цезарь с креветками",
+      "variants": [
+        {
+          "id": "caesar-shrimp-1",
+          "portion": "180 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Айсберг, помидоры черри, пармезан, соус цезарь, жареные креветки. Соус цезарь: майонез, чеснок, анчоус, каперсы, горчица, сок лимона.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "eggplant-tomatoes",
+      "category": "Салаты",
+      "name": "Баклажаны и томаты",
+      "variants": [
+        {
+          "id": "eggplant-tomatoes-1",
+          "portion": "180 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Баклажаны во фритюре в кисло-сладком соусе sweet chili, творожный сыр, помидоры черри, кунжут, петрушка.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "georgian-salad",
+      "category": "Салаты",
+      "name": "По-грузински с орехом",
+      "variants": [
+        {
+          "id": "georgian-salad-1",
+          "portion": "180 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Свежие томаты, огурцы, лук, базилик, петрушка, грецкий орех, растительное масло, уксус.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "mushroom-caps",
+      "category": "Горячие закуски",
+      "name": "Грибные шапочки",
+      "variants": [
+        {
+          "id": "mushroom-caps-1",
+          "portion": "250 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Шапочки шампиньонов, сулугуни, имеретинский сыр.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "hot-eggplant",
+      "category": "Горячие закуски",
+      "name": "Горячий баклажан",
+      "variants": [
+        {
+          "id": "hot-eggplant-1",
+          "portion": "250 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Баклажан, смесь сыров, томаты, зелень, кукурузный крахмал, чеснок.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cheese-sticks",
+      "category": "Горячие закуски",
+      "name": "Сырные палочки с соусом",
+      "variants": [
+        {
+          "id": "cheese-sticks-1",
+          "portion": "150/30 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Сулугуни в кляре, соус наршараб.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "lobio",
+      "category": "Горячие закуски",
+      "name": "Лобио",
+      "variants": [
+        {
+          "id": "lobio-1",
+          "portion": "250 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Отварная фасоль, красный лук, чеснок, зелень, специи. Подаётся с маринованным острым перцем и чесноком.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khinkali-lamb",
+      "category": "Хинкали",
+      "name": "Хинкали из баранины",
+      "variants": [
+        {
+          "id": "khinkali-lamb-1",
+          "portion": "1 шт.",
+          "priceRub": 130
+        }
+      ],
+      "composition": "Начинка: фарш из баранины, соль, красный перец, кинза.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Состав теста не указан; общий состав мясной начинки из заметок."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khinkali-pork-beef",
+      "category": "Хинкали",
+      "name": "Хинкали свинина / говядина",
+      "variants": [
+        {
+          "id": "khinkali-pork-beef-1",
+          "portion": "1 шт.",
+          "priceRub": 110
+        }
+      ],
+      "composition": "Начинка: фарш, соль, красный перец, кинза.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Состав теста не указан."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khinkali-cheese",
+      "category": "Хинкали",
+      "name": "Хинкали с сыром",
+      "variants": [
+        {
+          "id": "khinkali-cheese-1",
+          "portion": "1 шт.",
+          "priceRub": 90
+        }
+      ],
+      "composition": "Начинка: имеретинский сыр, сулугуни.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Состав теста не указан."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khinkali-mushrooms",
+      "category": "Хинкали",
+      "name": "Хинкали с грибами",
+      "variants": [
+        {
+          "id": "khinkali-mushrooms-1",
+          "portion": "1 шт.",
+          "priceRub": 90
+        }
+      ],
+      "composition": "Начинка: шампиньоны, сливки, лук.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Состав теста не указан."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khinkali-frying",
+      "category": "Хинкали",
+      "name": "Обжарка хинкали",
+      "variants": [
+        {
+          "id": "khinkali-frying-1",
+          "portion": "1 шт.",
+          "priceRub": 50
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "isAddon": true
+      },
+      "notes": [
+        "Доплата за обжарку одной штуки."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "meat-platter",
+      "category": "Холодные закуски",
+      "name": "Мясное плато",
+      "variants": [
+        {
+          "id": "meat-platter-1",
+          "portion": "180 г",
+          "priceRub": 790
+        }
+      ],
+      "composition": "Буженина, куриный рулет, говяжий язык. Подаётся с хреном.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cheese-platter",
+      "category": "Холодные закуски",
+      "name": "Сырное плато",
+      "variants": [
+        {
+          "id": "cheese-platter-1",
+          "portion": "180 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Молочный сулугуни, имеретинский сыр, копчёный сулугуни, ткемали.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "pickles",
+      "category": "Холодные закуски",
+      "name": "Ассорти солений",
+      "variants": [
+        {
+          "id": "pickles-1",
+          "portion": "300 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Солёные огурцы, помидоры, черемша, чеснок, острый перец, гурийская капуста.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "vegetable-bouquet",
+      "category": "Холодные закуски",
+      "name": "Букет овощей и зелени",
+      "variants": [
+        {
+          "id": "vegetable-bouquet-1",
+          "portion": "300 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Огурцы, помидоры, острый и болгарский перец, редис, укроп, зелёный лук, петрушка, кинза, базилик.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "satsivi",
+      "category": "Холодные закуски",
+      "name": "Сациви из курицы",
+      "variants": [
+        {
+          "id": "satsivi-1",
+          "portion": "200 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Бедро цыплёнка, грецкий орех.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Запись состава неполная; уточнить соус и остальные ингредиенты."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "herring",
+      "category": "Холодные закуски",
+      "name": "Сельдь с картофелем",
+      "variants": [
+        {
+          "id": "herring-1",
+          "portion": "200 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Сельдь, картофель, лук.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "pkhali",
+      "category": "Холодные закуски",
+      "name": "Ассорти пхали",
+      "variants": [
+        {
+          "id": "pkhali-1",
+          "portion": "200 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Перетёртые овощи: фасоль, свёкла; чеснок, гранат, зелень, грецкий орех.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "badrijani",
+      "category": "Холодные закуски",
+      "name": "Бадриджани",
+      "variants": [
+        {
+          "id": "badrijani-1",
+          "portion": "180 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Рулетики из баклажанов с кремовой начинкой из грецкого ореха и чеснока, гранат, грецкий орех сверху.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ajapsandali",
+      "category": "Холодные закуски",
+      "name": "Аджапсандал",
+      "variants": [
+        {
+          "id": "ajapsandali-1",
+          "portion": "180 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Овощное рагу: баклажаны, томаты, болгарский и острый перец, чеснок, лук, зелень.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "kharcho",
+      "category": "Супы",
+      "name": "Харчо",
+      "variants": [
+        {
+          "id": "kharcho-1",
+          "portion": "300 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Говяжья мякоть, рис, томаты, лук, специи, петрушка, острый перец.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "borscht",
+      "category": "Супы",
+      "name": "Борщ",
+      "variants": [
+        {
+          "id": "borscht-1",
+          "portion": "300 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Капуста, морковь, картофель, говяжья мякоть, лук, свёкла, томаты, петрушка, перец, чеснок. Подаётся с салом, чёрным хлебом, зелёным луком и сметаной.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "chicken-soup",
+      "category": "Супы",
+      "name": "Куриный суп",
+      "variants": [
+        {
+          "id": "chicken-soup-1",
+          "portion": "300 г",
+          "priceRub": 390
+        }
+      ],
+      "composition": "Куриное филе, лапша, морковь, картофель, лук, перепелиное яйцо.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1890.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "stroganoff",
+      "category": "Горячие блюда",
+      "name": "Бефстроганов от Шефа",
+      "variants": [
+        {
+          "id": "stroganoff-1",
+          "portion": "250 г",
+          "priceRub": 1190
+        }
+      ],
+      "composition": "Говяжий язык, обжаренные грибы и лук в сливках, картофельный мусс, зелёное масло, луковые чипсы, пряные огурцы, томатная паста. Иногда зелёный лук.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "braised-lamb",
+      "category": "Горячие блюда",
+      "name": "Томлёная баранина с картофелем",
+      "variants": [
+        {
+          "id": "braised-lamb-1",
+          "portion": "150/100 г",
+          "priceRub": 1190
+        }
+      ],
+      "composition": "Мякоть баранины, томлённая в соусе, картофель дольками в мундире, кабачок на мангале, ткемали.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить запись про вино-ягодный компонент."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "trout",
+      "category": "Горячие блюда",
+      "name": "Форель с овощами-гриль",
+      "variants": [
+        {
+          "id": "trout-1",
+          "portion": "250/100 г",
+          "priceRub": 1190
+        }
+      ],
+      "composition": "Форель, болгарский перец, кабачок, баклажан, помидор.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "chkmeruli",
+      "category": "Горячие блюда",
+      "name": "Чкмерули",
+      "variants": [
+        {
+          "id": "chkmeruli-1",
+          "portion": "500 г",
+          "priceRub": 990
+        }
+      ],
+      "composition": "Целый цыплёнок без хребта в чесночном сливочном соусе.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ojakhuri-beef",
+      "category": "Горячие блюда",
+      "name": "Оджахури из говяжьей вырезки",
+      "variants": [
+        {
+          "id": "ojakhuri-beef-1",
+          "portion": "300 г",
+          "priceRub": 890
+        }
+      ],
+      "composition": "Жаркое из говядины с картофелем, луком, чесноком, зеленью и томатами.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ojakhuri-pork",
+      "category": "Горячие блюда",
+      "name": "Оджахури из свинины",
+      "variants": [
+        {
+          "id": "ojakhuri-pork-1",
+          "portion": "300 г",
+          "priceRub": 790
+        }
+      ],
+      "composition": "Жаркое из свинины с картофелем, луком, чесноком, зеленью и томатами.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "dolma",
+      "category": "Горячие блюда",
+      "name": "Долма",
+      "variants": [
+        {
+          "id": "dolma-1",
+          "portion": "300/50 г",
+          "priceRub": 790
+        }
+      ],
+      "composition": "Тушёный фарш из свинины и говядины с рисом в виноградном листе, чесночный соус, зёрна граната.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "potatoes-mushrooms",
+      "category": "Гарниры",
+      "name": "Картофель с грибами по-домашнему",
+      "variants": [
+        {
+          "id": "potatoes-mushrooms-1",
+          "portion": "250 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Грибы, картофель, лук.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "grilled-mushrooms",
+      "category": "Гарниры",
+      "name": "Шампиньоны на мангале",
+      "variants": [
+        {
+          "id": "grilled-mushrooms-1",
+          "portion": "150 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Шампиньоны в майонезном соусе с паприкой.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "grilled-vegetables",
+      "category": "Гарниры",
+      "name": "Овощи-гриль",
+      "variants": [
+        {
+          "id": "grilled-vegetables-1",
+          "portion": "150 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": "Баклажаны, кабачки, помидоры, болгарский перец.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "fries",
+      "category": "Гарниры",
+      "name": "Картофель фри",
+      "variants": [
+        {
+          "id": "fries-1",
+          "portion": "150 г",
+          "priceRub": 390
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_7719E4A7-2A28-49DE-A84B-EF72CCCF49E2.jpeg",
+      "active": true
+    },
+    {
+      "id": "kubdari",
+      "category": "Выпечка",
+      "name": "Кубдари свинина / говядина",
+      "variants": [
+        {
+          "id": "kubdari-1",
+          "portion": "450 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "khachapuri-megreli",
+      "category": "Выпечка",
+      "name": "Хачапури по-мегрельски",
+      "variants": [
+        {
+          "id": "khachapuri-megreli-1",
+          "portion": "500 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "khachapuri-imereti",
+      "category": "Выпечка",
+      "name": "Хачапури по-имеретински",
+      "variants": [
+        {
+          "id": "khachapuri-imereti-1",
+          "portion": "450 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "khachapuri-adjari",
+      "category": "Выпечка",
+      "name": "Хачапури по-аджарски",
+      "variants": [
+        {
+          "id": "khachapuri-adjari-1",
+          "portion": "350 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "lavash",
+      "category": "Выпечка",
+      "name": "Лаваш",
+      "variants": [
+        {
+          "id": "lavash-1",
+          "portion": "150 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "black-bread",
+      "category": "Выпечка",
+      "name": "Хлеб чёрный",
+      "variants": [
+        {
+          "id": "black-bread-1",
+          "portion": "150 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "ketchup",
+      "category": "Соусы",
+      "name": "Кетчуп",
+      "variants": [
+        {
+          "id": "ketchup-1",
+          "portion": "40 г",
+          "priceRub": 90
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "narsharab",
+      "category": "Соусы",
+      "name": "Наршараб",
+      "variants": [
+        {
+          "id": "narsharab-1",
+          "portion": "40 г",
+          "priceRub": 90
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "sour-cream",
+      "category": "Соусы",
+      "name": "Сметана",
+      "variants": [
+        {
+          "id": "sour-cream-1",
+          "portion": "40 г",
+          "priceRub": 90
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "mayonnaise",
+      "category": "Соусы",
+      "name": "Майонез",
+      "variants": [
+        {
+          "id": "mayonnaise-1",
+          "portion": "40 г",
+          "priceRub": 90
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "tkemali",
+      "category": "Соусы",
+      "name": "Ткемали",
+      "variants": [
+        {
+          "id": "tkemali-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Алыча, специи, сахар, соль.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "satsebeli",
+      "category": "Соусы",
+      "name": "Сацебели",
+      "variants": [
+        {
+          "id": "satsebeli-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Томаты, зелень, немного острого перца.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "adjika-georgia",
+      "category": "Соусы",
+      "name": "Аджика по-грузински",
+      "variants": [
+        {
+          "id": "adjika-georgia-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Томаты, болгарский перец, острый перец, чеснок.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "adjika-abkhazia",
+      "category": "Соусы",
+      "name": "Аджика по-абхазски",
+      "variants": [
+        {
+          "id": "adjika-abkhazia-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Острый перец, грецкий орех, чеснок, специи.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "tartar",
+      "category": "Соусы",
+      "name": "Тартар",
+      "variants": [
+        {
+          "id": "tartar-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Чеснок, сметана, майонез, зелень, соль, огурец.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "garlic-sauce",
+      "category": "Соусы",
+      "name": "Чесночный",
+      "variants": [
+        {
+          "id": "garlic-sauce-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": "Чеснок, сметана, майонез, зелень, соль.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cheese-sauce",
+      "category": "Соусы",
+      "name": "Сырный",
+      "variants": [
+        {
+          "id": "cheese-sauce-1",
+          "portion": "40 г",
+          "priceRub": 190
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_387C1676-DDB7-4E49-9469-BD1FBADF8688.jpeg",
+      "active": true
+    },
+    {
+      "id": "dzhigit",
+      "category": "Мангал",
+      "name": "Завтрак Джигита",
+      "variants": [
+        {
+          "id": "dzhigit-1",
+          "portion": "900/420 г",
+          "priceRub": 5590
+        }
+      ],
+      "composition": "Шашлык из говяжьей вырезки, свинины, курицы и баранины, люля-кебаб из свинины и говядины, люля-кебаб из курицы, свежие овощи (помидор, огурец, зелень, лук), соусы сацебели, ткемали, аджика по-грузински.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "shashlik-lamb",
+      "category": "Мангал",
+      "name": "Шашлык из баранины",
+      "variants": [
+        {
+          "id": "shashlik-lamb-1",
+          "portion": "150/30 г",
+          "priceRub": 1090
+        }
+      ],
+      "composition": "Баранина (спина), лук, лаваш.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить часть туши и состав маринада."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "shashlik-beef",
+      "category": "Мангал",
+      "name": "Шашлык из говяжьей вырезки",
+      "variants": [
+        {
+          "id": "shashlik-beef-1",
+          "portion": "150/30 г",
+          "priceRub": 990
+        }
+      ],
+      "composition": "Говяжья вырезка, лук, лаваш.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить состав маринада."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "shashlik-pork",
+      "category": "Мангал",
+      "name": "Шашлык из свинины",
+      "variants": [
+        {
+          "id": "shashlik-pork-1",
+          "portion": "150/30 г",
+          "priceRub": 790
+        }
+      ],
+      "composition": "Свиная шея, лук, лаваш.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить состав маринада."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "shashlik-chicken",
+      "category": "Мангал",
+      "name": "Шашлык из курицы",
+      "variants": [
+        {
+          "id": "shashlik-chicken-1",
+          "portion": "150/30 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": "Куриное бедро, лук, лаваш.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Уточнить состав маринада."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "lyulya-pork-beef",
+      "category": "Мангал",
+      "name": "Люля-кебаб из свинины и говядины",
+      "variants": [
+        {
+          "id": "lyulya-pork-beef-1",
+          "portion": "150/30 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Полный состав и подачу уточнить."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "lyulya-chicken",
+      "category": "Мангал",
+      "name": "Люля-кебаб из курицы",
+      "variants": [
+        {
+          "id": "lyulya-chicken-1",
+          "portion": "150/30 г",
+          "priceRub": 690
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true
+    },
+    {
+      "id": "cheesecake",
+      "category": "Десерты",
+      "name": "Чизкейк по-грузински от Шефа",
+      "variants": [
+        {
+          "id": "cheesecake-1",
+          "portion": "180 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": "Чизкейк, пряный остро-сладкий соус.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Точный состав чизкейка и соуса не указан."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "fondant",
+      "category": "Десерты",
+      "name": "Шоколадный фондан",
+      "variants": [
+        {
+          "id": "fondant-1",
+          "portion": "180 г",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true
+    },
+    {
+      "id": "napoleon",
+      "category": "Десерты",
+      "name": "Наполеон",
+      "variants": [
+        {
+          "id": "napoleon-1",
+          "portion": "180 г",
+          "priceRub": 490
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1895.jpeg / IMG_1894.jpeg",
+      "active": true
+    },
+    {
+      "id": "veg-sticks",
+      "category": "Детское меню",
+      "name": "Овощные палочки",
+      "variants": [
+        {
+          "id": "veg-sticks-1",
+          "portion": "180 г",
+          "priceRub": 300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_4CCFE729-99A5-4E15-96F5-4EDBF27F74AD.jpeg",
+      "active": true
+    },
+    {
+      "id": "mac-cheese",
+      "category": "Детское меню",
+      "name": "Макароны с сыром",
+      "variants": [
+        {
+          "id": "mac-cheese-1",
+          "portion": "150 г",
+          "priceRub": 250
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_4CCFE729-99A5-4E15-96F5-4EDBF27F74AD.jpeg",
+      "active": true
+    },
+    {
+      "id": "nuggets",
+      "category": "Детское меню",
+      "name": "Наггетсы",
+      "variants": [
+        {
+          "id": "nuggets-1",
+          "portion": "220 г",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_4CCFE729-99A5-4E15-96F5-4EDBF27F74AD.jpeg",
+      "active": true
+    },
+    {
+      "id": "chicken-cutlets",
+      "category": "Детское меню",
+      "name": "Куриные котлеты с пюре",
+      "variants": [
+        {
+          "id": "chicken-cutlets-1",
+          "portion": "250 г",
+          "priceRub": 400
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_4CCFE729-99A5-4E15-96F5-4EDBF27F74AD.jpeg",
+      "active": true
+    },
+    {
+      "id": "mini-khinkali",
+      "category": "Детское меню",
+      "name": "Мини-хинкали с курицей",
+      "variants": [
+        {
+          "id": "mini-khinkali-1",
+          "portion": "150 г",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_4CCFE729-99A5-4E15-96F5-4EDBF27F74AD.jpeg",
+      "active": true
+    },
+    {
+      "id": "milkshake-vanilla",
+      "category": "Молочные коктейли",
+      "name": "Ванильный",
+      "variants": [
+        {
+          "id": "milkshake-vanilla-1",
+          "portion": "250 мл",
+          "priceRub": 420
+        }
+      ],
+      "composition": "Ванильное мороженое, молоко, взбитые сливки.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_EDD97109-96C8-482C-B59C-73D6F5857C40.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "milkshake-choc",
+      "category": "Молочные коктейли",
+      "name": "Шоколадный",
+      "variants": [
+        {
+          "id": "milkshake-choc-1",
+          "portion": "250 мл",
+          "priceRub": 420
+        }
+      ],
+      "composition": "Ванильное мороженое, молоко, шоколадный топпинг, взбитые сливки.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_EDD97109-96C8-482C-B59C-73D6F5857C40.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "milkshake-strawberry",
+      "category": "Молочные коктейли",
+      "name": "Клубничный",
+      "variants": [
+        {
+          "id": "milkshake-strawberry-1",
+          "portion": "250 мл",
+          "priceRub": 420
+        }
+      ],
+      "composition": "Ванильное мороженое, молоко, клубничный топпинг, взбитые сливки.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_EDD97109-96C8-482C-B59C-73D6F5857C40.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "milkshake-oreo",
+      "category": "Молочные коктейли",
+      "name": "Орео",
+      "variants": [
+        {
+          "id": "milkshake-oreo-1",
+          "portion": "250 мл",
+          "priceRub": 500
+        }
+      ],
+      "composition": "Ванильное мороженое, молоко, шоколадный топпинг, печенье Орео, взбитые сливки.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_EDD97109-96C8-482C-B59C-73D6F5857C40.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ice-cream",
+      "category": "Десерты",
+      "name": "Мороженое в ассортименте",
+      "variants": [
+        {
+          "id": "ice-cream-1",
+          "portion": "240 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Вкусы и состав уточнить."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_EDD97109-96C8-482C-B59C-73D6F5857C40.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ristretto",
+      "category": "Кофе",
+      "name": "Ристретто",
+      "variants": [
+        {
+          "id": "ristretto-1",
+          "portion": "30 мл",
+          "priceRub": 220
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "espresso",
+      "category": "Кофе",
+      "name": "Эспрессо",
+      "variants": [
+        {
+          "id": "espresso-1",
+          "portion": "40 мл",
+          "priceRub": 220
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "double-espresso",
+      "category": "Кофе",
+      "name": "Двойной эспрессо",
+      "variants": [
+        {
+          "id": "double-espresso-1",
+          "portion": "80 мл",
+          "priceRub": 270
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "americano",
+      "category": "Кофе",
+      "name": "Американо",
+      "variants": [
+        {
+          "id": "americano-1",
+          "portion": "200 мл",
+          "priceRub": 240
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "latte",
+      "category": "Кофе",
+      "name": "Латте",
+      "variants": [
+        {
+          "id": "latte-1",
+          "portion": "250 мл",
+          "priceRub": 280
+        },
+        {
+          "id": "latte-2",
+          "portion": "400 мл",
+          "priceRub": 390
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "cappuccino",
+      "category": "Кофе",
+      "name": "Капучино",
+      "variants": [
+        {
+          "id": "cappuccino-1",
+          "portion": "200 мл",
+          "priceRub": 280
+        },
+        {
+          "id": "cappuccino-2",
+          "portion": "380 мл",
+          "priceRub": 390
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "flat-white",
+      "category": "Кофе",
+      "name": "Флэт уайт",
+      "variants": [
+        {
+          "id": "flat-white-1",
+          "portion": "200 мл",
+          "priceRub": 310
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "raf",
+      "category": "Кофе",
+      "name": "Раф",
+      "variants": [
+        {
+          "id": "raf-1",
+          "portion": "380 мл",
+          "priceRub": 400
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "cocoa",
+      "category": "Кофе",
+      "name": "Какао",
+      "variants": [
+        {
+          "id": "cocoa-1",
+          "portion": "380 мл",
+          "priceRub": 250
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "assam",
+      "category": "Чай",
+      "name": "Чёрный Ассам",
+      "variants": [
+        {
+          "id": "assam-1",
+          "portion": "600 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Чёрный чай.",
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "earl-grey",
+      "category": "Чай",
+      "name": "Эрл Грей",
+      "variants": [
+        {
+          "id": "earl-grey-1",
+          "portion": "600 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Чёрный чай с бергамотом.",
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "sencha",
+      "category": "Чай",
+      "name": "Зелёный Сенча",
+      "variants": [
+        {
+          "id": "sencha-1",
+          "portion": "600 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Зелёный чай.",
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "milk-oolong",
+      "category": "Чай",
+      "name": "Молочный улун",
+      "variants": [
+        {
+          "id": "milk-oolong-1",
+          "portion": "600 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "В карточке ошибочно или неоднозначно указан зелёный пуэр; уточнить фактический чай."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "jasmine",
+      "category": "Чай",
+      "name": "Зелёный с жасмином",
+      "variants": [
+        {
+          "id": "jasmine-1",
+          "portion": "600 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "В карточке состав отсутствует."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "herbal-tea",
+      "category": "Чай",
+      "name": "Травяной сбор",
+      "variants": [
+        {
+          "id": "herbal-tea-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Сенча, ромашка, чабрец, кардамон, мята, мёд.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "strawberry-evening",
+      "category": "Чай",
+      "name": "Клубничный вечер",
+      "variants": [
+        {
+          "id": "strawberry-evening-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Пюре клубники, клубничный сироп, мята, лайм.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "mint-watermelon",
+      "category": "Чай",
+      "name": "Мята-Арбуз",
+      "variants": [
+        {
+          "id": "mint-watermelon-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Каркаде, лайм, мята.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [
+        "Арбуз в предоставленном составе не указан; уточнить."
+      ],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "orange-star-anise",
+      "category": "Чай",
+      "name": "Апельсин-Бадьян",
+      "variants": [
+        {
+          "id": "orange-star-anise-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Апельсин, апельсиновый сок, сахарный сироп, бадьян, мята.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "sea-buckthorn",
+      "category": "Чай",
+      "name": "Облепиха-Мёд",
+      "variants": [
+        {
+          "id": "sea-buckthorn-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Пюре облепихи, мёд, апельсин, палочка корицы.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ginger-tea",
+      "category": "Чай",
+      "name": "Имбирный",
+      "variants": [
+        {
+          "id": "ginger-tea-1",
+          "portion": "600 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": "Пюре имбиря, мёд, лайм.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "lemon",
+      "category": "Домашние лимонады",
+      "name": "Классический",
+      "variants": [
+        {
+          "id": "lemon-1",
+          "portion": "380 мл",
+          "priceRub": 280
+        },
+        {
+          "id": "lemon-2",
+          "portion": "1000 мл",
+          "priceRub": 560
+        }
+      ],
+      "composition": "Лимонный фреш, сахарный сироп, лимон, газированная вода.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "mango",
+      "category": "Домашние лимонады",
+      "name": "Манго",
+      "variants": [
+        {
+          "id": "mango-1",
+          "portion": "380 мл",
+          "priceRub": 320
+        },
+        {
+          "id": "mango-2",
+          "portion": "1000 мл",
+          "priceRub": 640
+        }
+      ],
+      "composition": "Пюре манго, сироп манго, лимонный фреш, газированная вода.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cherry-strawberry",
+      "category": "Домашние лимонады",
+      "name": "Вишня-Клубника",
+      "variants": [
+        {
+          "id": "cherry-strawberry-1",
+          "portion": "380 мл",
+          "priceRub": 320
+        },
+        {
+          "id": "cherry-strawberry-2",
+          "portion": "1000 мл",
+          "priceRub": 640
+        }
+      ],
+      "composition": "Пюре вишни, клубничный сироп, сироп ежевики, лимонный фреш, газированная вода.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "pear",
+      "category": "Домашние лимонады",
+      "name": "Груша",
+      "variants": [
+        {
+          "id": "pear-1",
+          "portion": "380 мл",
+          "priceRub": 320
+        },
+        {
+          "id": "pear-2",
+          "portion": "1000 мл",
+          "priceRub": 640
+        }
+      ],
+      "composition": "Пюре груши, лимонный фреш, газированная вода, груша.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "kiwi-tarragon",
+      "category": "Домашние лимонады",
+      "name": "Киви-Эстрагон",
+      "variants": [
+        {
+          "id": "kiwi-tarragon-1",
+          "portion": "380 мл",
+          "priceRub": 350
+        },
+        {
+          "id": "kiwi-tarragon-2",
+          "portion": "1000 мл",
+          "priceRub": 700
+        }
+      ],
+      "composition": "Пюре киви, сироп тархун, газированная вода, яблочный сок.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "mojito-na",
+      "category": "Домашние лимонады",
+      "name": "Мохито б/а",
+      "variants": [
+        {
+          "id": "mojito-na-1",
+          "portion": "380 мл",
+          "priceRub": 350
+        },
+        {
+          "id": "mojito-na-2",
+          "portion": "1000 мл",
+          "priceRub": 700
+        }
+      ],
+      "composition": "Лимонный фреш, фреш лайма, сахарный сироп, мята, газированная вода.",
+      "compositionStatus": "provided_unverified",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "nabeglavi",
+      "category": "Безалкогольные напитки",
+      "name": "Вода Набеглави",
+      "variants": [
+        {
+          "id": "nabeglavi-1",
+          "portion": "500 мл",
+          "priceRub": 380
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "sairme-sparkling",
+      "category": "Безалкогольные напитки",
+      "name": "Вода Саирме с газом",
+      "variants": [
+        {
+          "id": "sairme-sparkling-1",
+          "portion": "500 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "sairme-still",
+      "category": "Безалкогольные напитки",
+      "name": "Вода Саирме без газа",
+      "variants": [
+        {
+          "id": "sairme-still-1",
+          "portion": "500 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "natakhtari",
+      "category": "Безалкогольные напитки",
+      "name": "Лимонад Натахтари в ассортименте",
+      "variants": [
+        {
+          "id": "natakhtari-1",
+          "portion": "500 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "berry-mors",
+      "category": "Безалкогольные напитки",
+      "name": "Морс ягодный",
+      "variants": [
+        {
+          "id": "berry-mors-1",
+          "portion": "200 мл",
+          "priceRub": 200
+        },
+        {
+          "id": "berry-mors-2",
+          "portion": "1000 мл",
+          "priceRub": 500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "juice",
+      "category": "Безалкогольные напитки",
+      "name": "Соки в ассортименте",
+      "variants": [
+        {
+          "id": "juice-1",
+          "portion": "200 мл",
+          "priceRub": 260
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "cola",
+      "category": "Безалкогольные напитки",
+      "name": "Кока-кола в ассортименте",
+      "variants": [
+        {
+          "id": "cola-1",
+          "portion": "330 мл",
+          "priceRub": 380
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "tonic",
+      "category": "Безалкогольные напитки",
+      "name": "Тоник",
+      "variants": [
+        {
+          "id": "tonic-1",
+          "portion": "250 мл",
+          "priceRub": 300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "zhiguli",
+      "category": "Пиво",
+      "name": "Жигули Барное",
+      "variants": [
+        {
+          "id": "zhiguli-1",
+          "portion": "500 мл",
+          "priceRub": 470
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "zhiguli-mango",
+      "category": "Пиво",
+      "name": "Жигули Манго-Маракуйя",
+      "variants": [
+        {
+          "id": "zhiguli-mango-1",
+          "portion": "500 мл",
+          "priceRub": 580
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "amberweiss",
+      "category": "Пиво",
+      "name": "АмберВайс Драфт",
+      "variants": [
+        {
+          "id": "amberweiss-1",
+          "portion": "500 мл",
+          "priceRub": 550
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "georgian-beer",
+      "category": "Пиво",
+      "name": "Грузинское пиво",
+      "variants": [
+        {
+          "id": "georgian-beer-1",
+          "portion": "450 мл",
+          "priceRub": 550
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "stella-na",
+      "category": "Пиво",
+      "name": "Стелла Артуа б/а",
+      "variants": [
+        {
+          "id": "stella-na-1",
+          "portion": "450 мл",
+          "priceRub": 470
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "aperol",
+      "category": "Алкогольные коктейли",
+      "name": "Апероль Шприц",
+      "variants": [
+        {
+          "id": "aperol-1",
+          "portion": "350 мл",
+          "priceRub": 720
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "long-island",
+      "category": "Алкогольные коктейли",
+      "name": "Лонг-Айленд",
+      "variants": [
+        {
+          "id": "long-island-1",
+          "portion": "350 мл",
+          "priceRub": 640
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "mojito",
+      "category": "Алкогольные коктейли",
+      "name": "Мохито классический",
+      "variants": [
+        {
+          "id": "mojito-1",
+          "portion": "350 мл",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "negroni",
+      "category": "Алкогольные коктейли",
+      "name": "Негрони",
+      "variants": [
+        {
+          "id": "negroni-1",
+          "portion": "250 мл",
+          "priceRub": 800
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "margarita",
+      "category": "Алкогольные коктейли",
+      "name": "Маргарита",
+      "variants": [
+        {
+          "id": "margarita-1",
+          "portion": "150 мл",
+          "priceRub": 610
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "gin-tonic",
+      "category": "Алкогольные коктейли",
+      "name": "Джин Тоник",
+      "variants": [
+        {
+          "id": "gin-tonic-1",
+          "portion": "350 мл",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "tequila-sunrise",
+      "category": "Алкогольные коктейли",
+      "name": "Текила Санрайз",
+      "variants": [
+        {
+          "id": "tequila-sunrise-1",
+          "portion": "350 мл",
+          "priceRub": 630
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1887.jpeg",
+      "active": true
+    },
+    {
+      "id": "tincture-small",
+      "category": "Настойки",
+      "name": "Сет пробный",
+      "variants": [
+        {
+          "id": "tincture-small-1",
+          "portion": "4×20 мл",
+          "priceRub": 600
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true
+    },
+    {
+      "id": "tincture-large",
+      "category": "Настойки",
+      "name": "Сет сборный",
+      "variants": [
+        {
+          "id": "tincture-large-1",
+          "portion": "4×40 мл",
+          "priceRub": 900
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true
+    },
+    {
+      "id": "tincture",
+      "category": "Настойки",
+      "name": "Настойка в ассортименте",
+      "variants": [
+        {
+          "id": "tincture-1",
+          "portion": "40 мл",
+          "priceRub": 300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true
+    },
+    {
+      "id": "arktika",
+      "category": "Водка",
+      "name": "Арктика",
+      "variants": [
+        {
+          "id": "arktika-1",
+          "portion": "40 мл",
+          "priceRub": 290
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Россия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "onegin",
+      "category": "Водка",
+      "name": "Онегин",
+      "variants": [
+        {
+          "id": "onegin-1",
+          "portion": "40 мл",
+          "priceRub": 350
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Россия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "beluga",
+      "category": "Водка",
+      "name": "Белуга Нобл",
+      "variants": [
+        {
+          "id": "beluga-1",
+          "portion": "40 мл",
+          "priceRub": 410
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {},
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true
+    },
+    {
+      "id": "camus",
+      "category": "Коньяк / бренди",
+      "name": "Камю V.S.",
+      "variants": [
+        {
+          "id": "camus-1",
+          "portion": "40 мл",
+          "priceRub": 890
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Франция"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "hine",
+      "category": "Коньяк / бренди",
+      "name": "Эйч Бай Хайн V.S.O.P.",
+      "variants": [
+        {
+          "id": "hine-1",
+          "portion": "40 мл",
+          "priceRub": 1330
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Франция"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "ararat",
+      "category": "Коньяк / бренди",
+      "name": "Арарат 5 звёзд",
+      "variants": [
+        {
+          "id": "ararat-1",
+          "portion": "40 мл",
+          "priceRub": 430
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Армения"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "askaneli-brandy",
+      "category": "Коньяк / бренди",
+      "name": "Асканели 3 года",
+      "variants": [
+        {
+          "id": "askaneli-brandy-1",
+          "portion": "40 мл",
+          "priceRub": 320
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "lambay",
+      "category": "Виски / бурбон",
+      "name": "Ламбэй",
+      "variants": [
+        {
+          "id": "lambay-1",
+          "portion": "40 мл",
+          "priceRub": 1190
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "В заметках: для производства используется вулканическая вода из колодца Тринити на острове Ламбэй.",
+      "attributes": {
+        "country": "Ирландия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "jameson",
+      "category": "Виски / бурбон",
+      "name": "Джемесон",
+      "variants": [
+        {
+          "id": "jameson-1",
+          "portion": "40 мл",
+          "priceRub": 610
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Ирландия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "jim-beam",
+      "category": "Виски / бурбон",
+      "name": "Джим Бим",
+      "variants": [
+        {
+          "id": "jim-beam-1",
+          "portion": "40 мл",
+          "priceRub": 450
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Бурбон.",
+      "attributes": {
+        "country": "США"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "chacha-platinum",
+      "category": "Чача",
+      "name": "Асканели Платиновая",
+      "variants": [
+        {
+          "id": "chacha-platinum-1",
+          "portion": "40 мл",
+          "priceRub": 375
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Классическая, более мягкая, с выраженным вкусом.",
+      "attributes": {
+        "country": "Грузия",
+        "abvPercent": 40
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "chacha-gold",
+      "category": "Чача",
+      "name": "Асканели Золотая",
+      "variants": [
+        {
+          "id": "chacha-gold-1",
+          "portion": "40 мл",
+          "priceRub": 375
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Во вкусе доминируют пряности.",
+      "attributes": {
+        "country": "Грузия",
+        "abvPercent": 40
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cuervo-silver",
+      "category": "Текила",
+      "name": "Хосе Куэрво Сильвер",
+      "variants": [
+        {
+          "id": "cuervo-silver-1",
+          "portion": "40 мл",
+          "priceRub": 550
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Белая текила, солоноватый минеральный вкус с лёгкой горчинкой.",
+      "attributes": {
+        "country": "Мексика"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "cuervo-reposado",
+      "category": "Текила",
+      "name": "Хосе Куэрво Репосадо",
+      "variants": [
+        {
+          "id": "cuervo-reposado-1",
+          "portion": "40 мл",
+          "priceRub": 550
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Золотистый цвет, сладковатый фруктовый вкус.",
+      "attributes": {
+        "country": "Мексика"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "hoppers",
+      "category": "Джин",
+      "name": "Хопперс Ориджинал",
+      "variants": [
+        {
+          "id": "hoppers-1",
+          "portion": "40 мл",
+          "priceRub": 320
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Ноты цитруса, трав и можжевельника.",
+      "attributes": {
+        "country": "Россия"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "gin-mare",
+      "category": "Джин",
+      "name": "Джин Маре",
+      "variants": [
+        {
+          "id": "gin-mare-1",
+          "portion": "40 мл",
+          "priceRub": 770
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Пикантное послевкусие, ноты пряностей и розмарина.",
+      "attributes": {
+        "country": "Испания"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1888.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "branca-limited",
+      "category": "Ликёры",
+      "name": "Бранка Лимитед",
+      "variants": [
+        {
+          "id": "branca-limited-1",
+          "portion": "40 мл",
+          "priceRub": 550
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Вкус ментола, трав и специй.",
+      "attributes": {
+        "country": "Италия"
+      },
+      "notes": [],
+      "aliases": [
+        "Фернет Бранка Лимитед"
+      ],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "branca-menta",
+      "category": "Ликёры",
+      "name": "Бранка Мента",
+      "variants": [
+        {
+          "id": "branca-menta-1",
+          "portion": "40 мл",
+          "priceRub": 460
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "В карточке указано: производится в Милане с 1845 года; не проверено.",
+      "attributes": {
+        "country": "Италия"
+      },
+      "notes": [],
+      "aliases": [
+        "Фернет Бранка Мента"
+      ],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "matusalem-platino",
+      "category": "Ром",
+      "name": "Матусалем Платино",
+      "variants": [
+        {
+          "id": "matusalem-platino-1",
+          "portion": "40 мл",
+          "priceRub": 590
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Прозрачный; в аромате лёгкие ноты леденцов, карамели и ванили.",
+      "attributes": {
+        "country": "Доминиканская Республика"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "matusalem-solera",
+      "category": "Ром",
+      "name": "Матусалем Солера 7 лет",
+      "variants": [
+        {
+          "id": "matusalem-solera-1",
+          "portion": "40 мл",
+          "priceRub": 650
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Золотисто-медный цвет.",
+      "attributes": {
+        "country": "Доминиканская Республика"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "matusalem-reserva",
+      "category": "Ром",
+      "name": "Матусалем Гран Резерва 15 лет",
+      "variants": [
+        {
+          "id": "matusalem-reserva-1",
+          "portion": "40 мл",
+          "priceRub": 815
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": "Янтарный цвет с красноватым оттенком.",
+      "attributes": {
+        "country": "Доминиканская Республика"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "mukuzani",
+      "category": "Грузинские красные вина",
+      "name": "Мукузани",
+      "variants": [
+        {
+          "id": "mukuzani-1",
+          "portion": "125 мл",
+          "priceRub": 640
+        },
+        {
+          "id": "mukuzani-2",
+          "portion": "750 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "сухое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "saperavi",
+      "category": "Грузинские красные вина",
+      "name": "Саперави",
+      "variants": [
+        {
+          "id": "saperavi-1",
+          "portion": "125 мл",
+          "priceRub": 640
+        },
+        {
+          "id": "saperavi-2",
+          "portion": "750 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "сухое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "house-red-dry",
+      "category": "Грузинские красные вина",
+      "name": "Домашнее красное — сухое",
+      "variants": [
+        {
+          "id": "house-red-dry-1",
+          "portion": "125 мл",
+          "priceRub": 480
+        },
+        {
+          "id": "house-red-dry-2",
+          "portion": "1000 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "сухое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "house-red-semi",
+      "category": "Грузинские красные вина",
+      "name": "Домашнее красное — полусладкое",
+      "variants": [
+        {
+          "id": "house-red-semi-1",
+          "portion": "125 мл",
+          "priceRub": 480
+        },
+        {
+          "id": "house-red-semi-2",
+          "portion": "1000 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "полусладкое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "kindzmarauli",
+      "category": "Грузинские красные вина",
+      "name": "Киндзмараули",
+      "variants": [
+        {
+          "id": "kindzmarauli-1",
+          "portion": "125 мл",
+          "priceRub": 690
+        },
+        {
+          "id": "kindzmarauli-2",
+          "portion": "750 мл",
+          "priceRub": 3750
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "полусладкое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "khvanchkara",
+      "category": "Грузинские красные вина",
+      "name": "Хванчкара",
+      "variants": [
+        {
+          "id": "khvanchkara-1",
+          "portion": "750 мл",
+          "priceRub": 5300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "красное",
+        "sweetness": "полусладкое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "tsinandali",
+      "category": "Грузинские белые вина",
+      "name": "Цинандали",
+      "variants": [
+        {
+          "id": "tsinandali-1",
+          "portion": "125 мл",
+          "priceRub": 640
+        },
+        {
+          "id": "tsinandali-2",
+          "portion": "750 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "белое",
+        "sweetness": "сухое",
+        "grapes": [
+          "Ркацители",
+          "Мцване"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "house-white-dry",
+      "category": "Грузинские белые вина",
+      "name": "Домашнее белое — сухое",
+      "variants": [
+        {
+          "id": "house-white-dry-1",
+          "portion": "125 мл",
+          "priceRub": 480
+        },
+        {
+          "id": "house-white-dry-2",
+          "portion": "1000 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "белое",
+        "sweetness": "сухое",
+        "grapes": [
+          "Ркацители"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "house-white-semi",
+      "category": "Грузинские белые вина",
+      "name": "Домашнее белое — полусладкое",
+      "variants": [
+        {
+          "id": "house-white-semi-1",
+          "portion": "125 мл",
+          "priceRub": 480
+        },
+        {
+          "id": "house-white-semi-2",
+          "portion": "1000 мл",
+          "priceRub": 3500
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Грузия",
+        "color": "белое",
+        "sweetness": "полусладкое",
+        "grapes": [
+          "Ркацители"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "grand-noir-pinot",
+      "category": "Красные вина мира",
+      "name": "Ле Гран Нуар Пино Нуар",
+      "variants": [
+        {
+          "id": "grand-noir-pinot-1",
+          "portion": "125 мл",
+          "priceRub": 750
+        },
+        {
+          "id": "grand-noir-pinot-2",
+          "portion": "750 мл",
+          "priceRub": 4150
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Франция",
+        "color": "красное",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Пино Нуар"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "camden-shiraz",
+      "category": "Красные вина мира",
+      "name": "Камден Парк Шираз",
+      "variants": [
+        {
+          "id": "camden-shiraz-1",
+          "portion": "125 мл",
+          "priceRub": 780
+        },
+        {
+          "id": "camden-shiraz-2",
+          "portion": "750 мл",
+          "priceRub": 4300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Австралия",
+        "color": "красное",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Шираз"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "oak-cask-malbec",
+      "category": "Красные вина мира",
+      "name": "Оук Каск Мальбек",
+      "variants": [
+        {
+          "id": "oak-cask-malbec-1",
+          "portion": "125 мл",
+          "priceRub": 780
+        },
+        {
+          "id": "oak-cask-malbec-2",
+          "portion": "750 мл",
+          "priceRub": 4300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Аргентина",
+        "color": "красное",
+        "sweetness": "сухое",
+        "grapes": [
+          "Мальбек"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "estelar-cabernet",
+      "category": "Красные вина мира",
+      "name": "Эстелар Каберне Совиньон",
+      "variants": [
+        {
+          "id": "estelar-cabernet-1",
+          "portion": "750 мл",
+          "priceRub": 3750
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Чили",
+        "color": "красное",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Каберне Совиньон"
+        ],
+        "region": "Центральная долина"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "el-picaro",
+      "category": "Красные вина мира",
+      "name": "Эль Пикаро Матсу Темпранильо",
+      "variants": [
+        {
+          "id": "el-picaro-1",
+          "portion": "750 мл",
+          "priceRub": 5450
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Испания",
+        "color": "красное",
+        "sweetness": "сухое",
+        "grapes": [
+          "Темпранильо"
+        ],
+        "region": "Кастилия и Леон"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "grand-noir-chard",
+      "category": "Белые вина мира",
+      "name": "Ле Гран Нуар Шардоне",
+      "variants": [
+        {
+          "id": "grand-noir-chard-1",
+          "portion": "125 мл",
+          "priceRub": 750
+        },
+        {
+          "id": "grand-noir-chard-2",
+          "portion": "750 мл",
+          "priceRub": 4150
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Франция",
+        "color": "белое",
+        "sweetness": "сухое",
+        "grapes": [
+          "Шардоне"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "casa-defra-pinot",
+      "category": "Белые вина мира",
+      "name": "Каза Дефра Пино Гриджио",
+      "variants": [
+        {
+          "id": "casa-defra-pinot-1",
+          "portion": "125 мл",
+          "priceRub": 750
+        },
+        {
+          "id": "casa-defra-pinot-2",
+          "portion": "750 мл",
+          "priceRub": 4150
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "color": "белое",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Пино Гриджио"
+        ]
+      },
+      "notes": [
+        "В карточках указано другое название: Чело Пино Гриджио, Италия. Уточнить фактическую марку и страну."
+      ],
+      "aliases": [
+        "Чело Пино Гриджио"
+      ],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "hans-baer",
+      "category": "Белые вина мира",
+      "name": "Ханс Байер Рислинг",
+      "variants": [
+        {
+          "id": "hans-baer-1",
+          "portion": "125 мл",
+          "priceRub": 780
+        },
+        {
+          "id": "hans-baer-2",
+          "portion": "750 мл",
+          "priceRub": 4300
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Германия",
+        "color": "белое",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Рислинг"
+        ]
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "estelar-sauvignon",
+      "category": "Белые вина мира",
+      "name": "Эстелар Совиньон Блан",
+      "variants": [
+        {
+          "id": "estelar-sauvignon-1",
+          "portion": "750 мл",
+          "priceRub": 3750
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Чили",
+        "color": "белое",
+        "sweetness": "сухое",
+        "grapes": [
+          "Совиньон Блан"
+        ],
+        "region": "Центральная долина"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "misty-cliff",
+      "category": "Белые вина мира",
+      "name": "Мисти Клифф Совиньон Блан",
+      "variants": [
+        {
+          "id": "misty-cliff-1",
+          "portion": "750 мл",
+          "priceRub": 4950
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "country": "Новая Зеландия",
+        "color": "белое",
+        "sweetness": "полусухое",
+        "grapes": [
+          "Совиньон Блан"
+        ],
+        "region": "Мальборо"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "balaklava-muscat",
+      "category": "Игристые вина",
+      "name": "Балаклава Мускат",
+      "variants": [
+        {
+          "id": "balaklava-muscat-1",
+          "portion": "750 мл",
+          "priceRub": 3250
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "color": "игристое",
+        "sweetness": "полусладкое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "bruni-prosecco",
+      "category": "Игристые вина",
+      "name": "Бруни Просекко",
+      "variants": [
+        {
+          "id": "bruni-prosecco-1",
+          "portion": "750 мл",
+          "priceRub": 4200
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "color": "игристое",
+        "sweetness": "сухое"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "balaklava-chard",
+      "category": "Игристые вина",
+      "name": "Балаклава Шардоне",
+      "variants": [
+        {
+          "id": "balaklava-chard-1",
+          "portion": "750 мл",
+          "priceRub": 3250
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "color": "игристое",
+        "sweetness": "брют",
+        "region": "Крым"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    },
+    {
+      "id": "balaklava-pinot",
+      "category": "Игристые вина",
+      "name": "Балаклава Пино Нуар",
+      "variants": [
+        {
+          "id": "balaklava-pinot-1",
+          "portion": "750 мл",
+          "priceRub": 3250
+        }
+      ],
+      "composition": null,
+      "compositionStatus": "unknown",
+      "description": null,
+      "attributes": {
+        "color": "игристое розовое",
+        "sweetness": "брют розе",
+        "region": "Крым"
+      },
+      "notes": [],
+      "aliases": [],
+      "priceSource": "IMG_1889.jpeg",
+      "active": true,
+      "detailSource": "Заметки пользователя / карточки Quizlet / печатное меню; не технологические карты."
+    }
+  ]
+}
